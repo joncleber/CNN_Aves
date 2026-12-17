@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['Ave']
+
+roboflow:
+  workspace: clebers-workspace-ekliw
+  project: reconhecimento_contagem_puleiro
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/clebers-workspace-ekliw/reconhecimento_contagem_puleiro/dataset/1

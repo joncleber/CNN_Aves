@@ -1,0 +1,4 @@
+﻿imagem,confianca_minima,iou,total_aves_detectadas,arquivo_resultado
+8.jpeg,0.1,0.5,12,/Users/cleber/PycharmProjects/Projeto_Integrador/resultados_contagemV3/8_conf_0.10.jpg
+8.jpeg,0.25,0.5,12,/Users/cleber/PycharmProjects/Projeto_Integrador/resultados_contagemV3/8_conf_0.25.jpg
+8.jpeg,0.4,0.5,12,/Users/cleber/PycharmProjects/Projeto_Integrador/resultados_contagemV3/8_conf_0.40.jpg

@@ -40,12 +40,17 @@ __pycache__/
 # Resultados de treinamento
 runs/
 
+# Dataset V3 - manter local
+datasetV3/
 
 # Dataset V2 - manter local
 DatasetV2/
 
-# Resultados do treinamento V2
+# Resultados do treinamento V3
 runsV2/
+
+# Resultados do treinamento V2
+runsV3/
 
 # Arquivos do macOS
 .DS_Store

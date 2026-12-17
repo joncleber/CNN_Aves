@@ -1,9 +1,3 @@
-"""
-countAves.py — Contagem de aves em imagem estática com YOLOv8 V1.
-
-Edite os caminhos e as opções na seção CONFIGURAÇÃO.
-"""
-
 from pathlib import Path
 from collections import Counter
 import csv
@@ -22,7 +16,7 @@ MODEL_PATH = Path(
 )
 
 IMAGE_PATH = Path(
-    "/Users/cleber/PycharmProjects/Projeto_Integrador/Imagens_avulsa/imagem.jpeg"
+    "/Users/cleber/PycharmProjects/Projeto_Integrador/Imagens_avulsa/29-11-2026-2.jpeg"
 )
 
 OUTPUT_DIR = Path(
@@ -47,7 +41,7 @@ RUN_SINGLE = False
 SINGLE_CONFIDENCE = 0.25
 
 # False = somente classes de aves; True = todas as classes.
-COUNT_ALL_CLASSES = False
+COUNT_ALL_CLASSES = True
 
 CONFIDENCE_LEVELS = [0.10, 0.25, 0.40]
 
@@ -95,7 +89,8 @@ def process_image(model, image, confidence, bird_class_ids):
         source=image,
         imgsz=IMAGE_SIZE,
         conf=confidence,
-        iou=IOU_THRESHOLD,
+        iou=0.10,
+        agnostic_nms=True,
         classes=selected_classes,
         verbose=False,
     )[0]
